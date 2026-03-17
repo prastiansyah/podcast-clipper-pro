@@ -1,0 +1,54 @@
+# ╔══════════════════════════════════════════════════════╗
+# ║         Podcast Clipper Pro — Requirements           ║
+# ║                                                      ║
+# ║  Install:  pip install -r requirements.txt           ║
+# ║                                                      ║
+# ║  ⚠️  FFmpeg wajib diinstall TERPISAH (bukan pip):    ║
+# ║      https://ffmpeg.org/download.html                ║
+# ╚══════════════════════════════════════════════════════╝
+
+
+# ── GUI ────────────────────────────────────────────────
+customtkinter>=5.2.0          # Modern dark UI framework
+
+
+# ── Video / Download ───────────────────────────────────
+yt-dlp>=2024.1.0              # YouTube downloader
+ffmpeg-python>=0.2.0          # FFmpeg Python binding
+
+
+# ── AI / Transcription ─────────────────────────────────
+groq>=0.4.0                   # Groq API: Whisper + LLM (WAJIB)
+openai>=1.0.0                 # OpenAI API: GPT-4o scoring (opsional)
+# anthropic>=0.20.0           # Claude API — uncomment jika pakai Claude provider
+
+
+# ── Audio Analysis ─────────────────────────────────────
+# Opsional — untuk fitur Audio Energy Analysis
+# Kalau tidak diinstall, fitur ini di-skip otomatis
+librosa>=0.10.0
+soundfile>=0.12.0
+numpy<2.0.0                   # numpy 2.x belum kompatibel dengan librosa
+
+
+# ── Image / Thumbnail ──────────────────────────────────
+Pillow>=10.0.0                # Generate thumbnail per clip
+
+
+# ── Utilities ──────────────────────────────────────────
+requests>=2.31.0
+tqdm>=4.66.0
+
+
+# ══════════════════════════════════════════════════════
+#  INSTALL OPSIONAL (tidak otomatis)
+# ══════════════════════════════════════════════════════
+
+# Local Whisper (fallback jika Groq gagal / offline):
+#   pip install openai-whisper
+#
+# Face tracking / auto-reframe:
+#   pip install opencv-python
+#
+# Groq Whisper — gratis, daftar di:
+#   https://console.groq.com

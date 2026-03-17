@@ -1,0 +1,15 @@
+cookies.txt
+apikeygroq.txt
+crash_log.txt
+.groq_usage.json
+.virality_patterns.json
+config.json
+*.key
+__pycache__/
+venv/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+podcast_clips/
+{src,config,data}/
